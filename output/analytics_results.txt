@@ -1,0 +1,59 @@
+
+1. Leads by Lifecycle Stage
+      lifecycle_stage  total_leads
+           Subscriber           62
+                  SQL           26
+                  MQL           26
+          Opportunity           23
+    Customer - Active           22
+              Dormant           20
+             Win-back           15
+         Disqualified           11
+Customer - Onboarding           10
+              Renewal            8
+                 Lost            7
+   Customer - Service            7
+              Nurture            3
+
+
+2. Team Workload
+                         team priority  lead_count
+           Account Management   Medium          22
+Customer Success (Onboarding)     High          10
+             Enterprise Sales     High          11
+                 Inside Sales     High          38
+                 Inside Sales   Medium          26
+            Marketing Nurture      Low          76
+                 Reactivation      Low          20
+                     Renewals     High           8
+                      Service     High           7
+                     Win-back     High          15
+                     Win-back   Medium           7
+
+
+3. Renewal Window Value
+ renewal_window_value
+             507000.0
+
+
+4. Best Lead Source
+     source  total_leads  qualified_leads  qualified_percentage
+ Trade Show           30               16                 53.33
+   Referral           34               17                 50.00
+Paid Search           34               16                 47.06
+    Website           40               18                 45.00
+    Webinar           34               15                 44.12
+    Partner           36               13                 36.11
+   Outbound           32                9                 28.13
+
+
+5. High Severity Open Tickets
+lead_id first_name last_name ticket_id severity    status  customer_value
+  L0118       Isha    Kapoor    T00042     High      Open        120000.0
+  L0139       Emma     Singh    T00053     High Escalated         60000.0
+  L0175       Nina     Mehta    T00065     High      Open         60000.0
+  L0228       Hana      Khan    T00079     High Escalated         24000.0
+  L0133      Rohan     Brown    T00049     High Escalated         12000.0
+  L0037      Kabir       Roy    T00017     High      Open          5000.0
+  L0123        Dev     Patel    T00044     High      Open          5000.0
+

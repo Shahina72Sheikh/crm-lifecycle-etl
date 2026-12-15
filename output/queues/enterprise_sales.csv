@@ -1,0 +1,12 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,lifecycle_stage,team,priority,reason
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,(797) 555-1067,Nova Mobility 85,3000.0,Software,USA,Outbound,Qualified,2026-02-06,,52.0,Opportunity,Enterprise Sales,High,Open enterprise opportunity
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,650.0,Retail,INDIA,Referral,Qualified,2026-03-07,k.dsouza,65.0,Opportunity,Enterprise Sales,High,Open enterprise opportunity
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,(632) 555-1606,Nova Works 63,1200.0,Healthcare,INDIA,Referral,Qualified,2026-03-19,m.chen,61.0,Opportunity,Enterprise Sales,High,Open enterprise opportunity
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,12345,Orbit Systems 21,650.0,Healthcare,UNITED KINGDOM,Webinar,Qualified,2026-07-25,,56.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,12345,Nova Works 94,1200.0,Healthcare,USA,Paid Search,Qualified,2026-07-28,k.dsouza,55.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,(210) 555-8682,Summit Finance 75,650.0,Education,UNITED KINGDOM,Partner,Qualified,2026-08-14,,57.0,Opportunity,Enterprise Sales,High,Open enterprise opportunity
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,+91 9859469782,Blue Logistics 73,650.0,Education,GERMANY,Outbound,Qualified,2026-08-17,s.ali,63.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,(985) 555-4813,Nova Logistics 61,1200.0,Education,USA,Referral,Qualified,2026-10-13,k.dsouza,75.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,+91 9822799546,Bright Works 89,3000.0,Manufacturing,UNITED KINGDOM,Website,Qualified,2026-10-13,m.chen,65.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,12345,Cedar Finance 12,3000.0,Financial Services,INDIA,Referral,Qualified,2026-10-14,a.rao,72.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead
+L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,1200.0,Financial Services,GERMANY,Outbound,Qualified,2026-10-17,,59.0,SQL,Enterprise Sales,High,High score or qualified enterprise lead

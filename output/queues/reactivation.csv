@@ -1,0 +1,21 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,lifecycle_stage,team,priority,reason
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,12345,North Works 54,3000.0,Healthcare,INDIA,Outbound,New,2025-01-04,a.rao,4.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,12345,Bright Mobility 77,25.0,Manufacturing,USA,Website,New,2025-02-07,s.ali,3.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,+91 9816232730,Apex Foods 61,650.0,Manufacturing,USA,Outbound,New,2025-04-16,m.chen,3.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,(383) 555-8433,Cedar Foods 42,650.0,Software,USA,Referral,New,2025-05-11,,1.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,12345,Zen Logistics 46,12.0,Manufacturing,UNITED KINGDOM,Paid Search,New,2025-05-15,s.ali,4.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,150.0,Retail,USA,Partner,New,2025-05-25,k.dsouza,1.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,+91 9815935671,Bright Mobility 1,400.0,Retail,UNITED KINGDOM,Outbound,New,2025-09-05,a.rao,6.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,+91 9814809280,Blue Health 52,400.0,Manufacturing,UAE,Partner,New,2025-11-26,,1.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0014,Kabir,Khan,kabir.khan@cedar-labs-94.example.com,12345,Cedar Labs 94,1200.0,Education,UAE,Referral,New,2026-01-10,k.dsouza,0.0,Dormant,Reactivation,Low,No activity for over 90 days
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,(748) 555-1306,Nova Mobility 93,250.0,Financial Services,USA,Website,New,2026-02-13,m.chen,3.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0159,Hana,Mehta,hana.mehta@cedar-retail-74.example.com,12345,Cedar Retail 74,40.0,Healthcare,INDIA,Trade Show,New,2026-03-09,,0.0,Dormant,Reactivation,Low,No activity for over 90 days
+L0198,Dev,Kapoor,dev.kapoor@pioneer-works-59.example.com,(335) 555-6021,Pioneer Works 59,150.0,Healthcare,UNITED KINGDOM,Referral,New,2026-06-10,a.rao,0.0,Dormant,Reactivation,Low,No activity for over 90 days
+L0043,Maya,Iyer,maya.iyer@summit-logistics-26.example.com,12345,Summit Logistics 26,12.0,Manufacturing,UNITED KINGDOM,Referral,New,2026-07-11,,0.0,Dormant,Reactivation,Low,No activity for over 90 days
+L0008,Arjun,Silva,arjun.silva@zen-finance-97.example.com,12345,Zen Finance 97,650.0,Manufacturing,UNITED KINGDOM,Webinar,New,2026-08-08,s.ali,3.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0208,Chloe,Sharma,chloe.sharma@north-labs-96.example.com,(556) 555-6770,North Labs 96,150.0,Education,UAE,Webinar,New,2026-08-09,,0.0,Dormant,Reactivation,Low,No activity for over 90 days
+L0155,Lucas,Costa,lucas.costa@apex-mobility-12.example.com,,Apex Mobility 12,25.0,Financial Services,UAE,Partner,New,2026-08-11,m.chen,0.0,Dormant,Reactivation,Low,No activity for over 90 days
+L0140,Chloe,Fox,chloe.fox@summit-mobility-74.example.com,,Summit Mobility 74,1200.0,Retail,UNITED KINGDOM,Website,New,2026-09-24,,3.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0107,Dev,Roy,dev.roy@zen-health-61.example.com,,Zen Health 61,80.0,Healthcare,INDIA,Webinar,New,2026-09-29,s.ali,2.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0091,Isha,Das,isha.das@orbit-finance-53.example.com,12345,Orbit Finance 53,25.0,Financial Services,INDIA,Website,New,2026-10-22,,1.0,Dormant,Reactivation,Low,No recent activity for over 90 days
+L0204,Chloe,Kapoor,chloe.kapoor@zen-logistics-34.example.com,,Zen Logistics 34,40.0,Education,INDIA,Referral,New,2026-10-22,a.rao,3.0,Dormant,Reactivation,Low,No recent activity for over 90 days

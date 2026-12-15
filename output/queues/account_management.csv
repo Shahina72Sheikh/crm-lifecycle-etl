@@ -1,0 +1,23 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,lead_score,lifecycle_stage,team,priority,reason
+L0103,Maya,Nguyen,maya.nguyen@nova-foods-19.example.com,+91 9891692326,Nova Foods 19,3000.0,Financial Services,USA,Website,Converted,2025-01-09,s.ali,20.0,Customer - Active,Account Management,Medium,Existing customer
+L0218,Sofia,Kapoor,sofia.kapoor@zen-studio-33.example.com,,Zen Studio 33,650.0,Manufacturing,UNITED KINGDOM,Outbound,Converted,2025-08-30,,26.0,Customer - Active,Account Management,Medium,Existing customer
+L0064,Dev,Silva,dev.silva@summit-works-27.example.com,(215) 555-4470,Summit Works 27,250.0,Software,UNITED KINGDOM,Webinar,Converted,2025-09-26,,37.0,Customer - Active,Account Management,Medium,Existing customer
+L0148,Maya,Singh,maya.singh@bright-studio-14.example.com,,Bright Studio 14,40.0,Retail,USA,Website,Converted,2025-09-30,s.ali,22.0,Customer - Active,Account Management,Medium,Existing customer
+L0182,Zara,Walker,zara.walker@bright-studio-5.example.com,12345,Bright Studio 5,250.0,Retail,UNITED KINGDOM,Webinar,Converted,2025-10-14,s.ali,36.0,Customer - Active,Account Management,Medium,Existing customer
+L0022,Arjun,Khan,arjun.khan@north-systems-99.example.com,+91 9855617282,North Systems 99,400.0,Financial Services,UAE,Trade Show,Converted,2025-10-15,s.ali,13.0,Customer - Active,Account Management,Medium,Existing customer
+L0181,Nina,Roy,nina.roy@apex-foods-46.example.com,,Apex Foods 46,150.0,Manufacturing,USA,Website,Converted,2025-10-30,s.ali,4.0,Customer - Active,Account Management,Medium,Existing customer
+L0031,Chloe,Kapoor,chloe.kapoor@zen-health-58.example.com,,Zen Health 58,1200.0,Software,INDIA,Paid Search,Converted,2025-11-07,s.ali,16.0,Customer - Active,Account Management,Medium,Existing customer
+L0119,Omar,Silva,omar.silva@blue-logistics-96.example.com,(835) 555-8259,Blue Logistics 96,150.0,Education,USA,Outbound,Converted,2025-11-20,,4.0,Customer - Active,Account Management,Medium,Existing customer
+L0168,Lucas,Müller,lucas.muller@pioneer-foods-68.example.com,+91 9838058347,Pioneer Foods 68,80.0,Education,GERMANY,Website,Converted,2026-01-13,,19.0,Customer - Active,Account Management,Medium,Existing customer
+L0006,Noah,Brown,noah.brown@cedar-foods-87.example.com,12345,Cedar Foods 87,40.0,Software,USA,Referral,Converted,2026-02-06,s.ali,16.0,Customer - Active,Account Management,Medium,Existing customer
+L0056,Olivia,Rossi,olivia.rossi@bright-health-79.example.com,(448) 555-1831,Bright Health 79,3000.0,Software,INDIA,Paid Search,Converted,2026-04-01,,43.0,Customer - Active,Account Management,Medium,Existing customer
+L0030,Kabir,Smith,kabir.smith@summit-mobility-3.example.com,(449) 555-3063,Summit Mobility 3,12.0,Manufacturing,USA,Trade Show,Converted,2026-05-30,k.dsouza,16.0,Customer - Active,Account Management,Medium,Existing customer
+L0075,Kabir,Das,kabir.das@apex-health-39.example.com,+91 9825446483,Apex Health 39,12.0,Healthcare,USA,Trade Show,Converted,2026-06-20,,34.0,Customer - Active,Account Management,Medium,Existing customer
+L0041,Zara,Costa,zara.costa@zen-works-9.example.com,+91 9877085942,Zen Works 9,25.0,Manufacturing,USA,Partner,Converted,2026-07-06,m.chen,3.0,Customer - Active,Account Management,Medium,Existing customer
+L0032,Omar,Costa,omar.costa@apex-systems-48.example.com,+91 9873655158,Apex Systems 48,40.0,Software,USA,Outbound,Converted,2026-07-13,,8.0,Customer - Active,Account Management,Medium,Existing customer
+L0224,Lucas,Nguyen,lucas.nguyen@pioneer-works-44.example.com,12345,Pioneer Works 44,650.0,Software,USA,Website,Converted,2026-07-14,s.ali,26.0,Customer - Active,Account Management,Medium,Existing customer
+L0055,Olivia,Iyer,olivia.iyer@summit-systems-99.example.com,,Summit Systems 99,150.0,Manufacturing,USA,Referral,Converted,2026-07-17,,15.0,Customer - Active,Account Management,Medium,Existing customer
+L0058,Omar,Iyer,omar.iyer@zen-retail-23.example.com,,Zen Retail 23,3000.0,Education,INDIA,Webinar,Converted,2026-08-07,s.ali,20.0,Customer - Active,Account Management,Medium,Existing customer
+L0234,Rohan,Costa,rohan.costa@apex-works-21.example.com,12345,Apex Works 21,3000.0,Healthcare,INDIA,Trade Show,Converted,2026-09-01,a.rao,3.0,Customer - Active,Account Management,Medium,Existing customer
+L0152,Rohan,Silva,rohan.silva@nova-finance-58.example.com,,Nova Finance 58,650.0,Manufacturing,INDIA,Referral,Converted,2026-09-14,m.chen,25.0,Customer - Active,Account Management,Medium,Existing customer
+L0102,Emma,Brown,emma.brown@bright-mobility-34.example.com,12345,Bright Mobility 34,250.0,Financial Services,GERMANY,Paid Search,Converted,2026-11-09,,3.0,Customer - Active,Account Management,Medium,Existing customer
